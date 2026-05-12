@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Admin Login</title>
+
+<link rel="stylesheet" href="/css/auth.css">
+
+</head>
+
+<body>
+
+<div class="auth-card">
+
+<h2>
+Admin Login
+</h2>
+
+<p class="subtitle">
+Only authorized admins can access panel
+</p>
+
+<form action="/admin-login" method="POST">
+
+<input type="email"
+name="email"
+placeholder="Admin Email"
+required>
+
+<input type="password"
+name="password"
+placeholder="Admin Password"
+required>
+
+<button type="submit">
+Login as Admin
+</button>
+
+</form>
+
+<p class="bottom-text">
+
+Go back to
+
+<a href="/">
+Home
+</a>
+
+</p>
+
+</div>
+
+</body>
+</html>
